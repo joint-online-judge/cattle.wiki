@@ -12,9 +12,6 @@ This project is divided into several parts. This repo is the front-end of JOJ 2.
   * Basically Javascript with **types**
 * [React Official Documentation](https://reactjs.org/)
   * Know how to write a basic react project without any extra packages
-* [Mobx](https://github.com/mobxjs/mobx)
-  * Global state management
-  * Warning: do not overuse this package. Only share state between components when necessary: e.g. authentication
 * [react-router](https://reactrouter.com/)
   * Front-end router
   * Wrap authentication logic in the router layer 
